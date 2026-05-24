@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Пожелание дня</title>
+<style>
+body {
+    background-color: #d6001c;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+.box {
+    background: rgba(255,255,255,0.1);
+    width: 60%;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    font-size: 2em;
+}
+button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    font-size: 1em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<h1>✨ Твоё пожелание дня ✨</h1>
+
+<div class="box" id="wish"></div>
+
+<button onclick="newWish()">Получить новое пожелание</button>
+
+<script>
+const wishes = [
+"Сегодня отличный день для новых воспоминаний!",
+"Улыбнись — впереди тебя ждёт что‑то хорошее.",
+"Поделись хорошим настроением с кем‑то рядом.",
+"Даже маленький момент может стать особенным.",
+"Пусть сегодняшний день принесёт тебе радость.",
+"Ты способен сделать этот день лучше.",
+"Хорошее настроение начинается с маленьких вещей."
+];
+
+function newWish() {
+    const random = wishes[Math.floor(Math.random() * wishes.length)];
+    document.getElementById("wish").innerText = random;
+}
+
+newWish();
+</script>
+
+</body>
+</html>
